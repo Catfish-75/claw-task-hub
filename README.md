@@ -1,5 +1,7 @@
 # Claw Task Hub
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-catfish-75-claw-task-hub-5d81929a/badge.svg)](https://www.tensorblock.co/mcp/servers/github-catfish-75-claw-task-hub-5d81929a)
+
 Claw Task Hub is a local-first, Linear-like task hub designed primarily for AI agents and agentic harnesses. Humans can use the familiar issue-tracker UI, but the durable contract is optimized for agents that need deterministic project, issue, comment, session, claim, and acceptance-trail workflows.
 
 It is designed for autonomous and semi-autonomous workflows across MCP-compatible agents, CLIs, and local automation runtimes.
